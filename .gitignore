@@ -1,7 +1,18 @@
+# Python Virtual Environments & Caches
+venv/
+env/
+ENV/
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment Variables & Secrets
+.env
+.env.*
+
 # Miscellaneous
 *.class
 *.log
-*.pyc
 *.swp
 .DS_Store
 .atom/
@@ -11,9 +22,6 @@
 .svn/
 .swiftpm/
 migrate_working_dir/
-
-# Environment Variables
-.env
 
 # IntelliJ related
 *.iml
