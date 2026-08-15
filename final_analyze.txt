@@ -1,0 +1,5 @@
+Analyzing gps_tracker...                                        
+
+   info - Use 'const' with the constructor to improve performance. Try adding the 'const' keyword to the constructor invocation - lib\screens\home_screen.dart:143:18 - prefer_const_constructors
+
+1 issue found. (ran in 1.9s)

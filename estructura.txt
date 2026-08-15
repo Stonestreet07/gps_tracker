@@ -1,0 +1,10 @@
+.dart_tool
+estructura.txt
+flutter_analyze.txt
+gps_server.py
+lib
+main.py
+pubspec.lock
+pubspec.yaml
+simulador_gps.py
+TODO.md
